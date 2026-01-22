@@ -1,0 +1,109 @@
+/* src/components/ProductCard/ProductCard.module.scss */
+@use "../../scss/variables" as *;
+
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: $color-surface;               
+  border: 1px solid $color-border-soft;
+  border-radius: $radius-md;
+  overflow: hidden;
+}
+
+/* Same image area for all cards */
+.media {
+  position: relative;
+  display: block;
+  inline-size: 100%;
+  block-size: 220px;
+
+  @media (min-width: 768px) {
+    block-size: 280px;
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+  }
+}
+
+.badge {
+  position: absolute;
+  left: 0.75rem;
+  top: 0.75rem;
+  background: $color-accent;  
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.5rem;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 0.9rem 0.9rem 1rem;
+  flex: 1;
+}
+
+.title {
+  font-size: 1rem;
+  line-height: 1.2;
+  color: #0c0d07;
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+}
+
+
+.prices {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.now {
+  color: $color-text;
+  font-weight: 700;
+}
+
+.before {
+  color: #777;
+  text-decoration: line-through;
+  font-size: 0.95rem;
+}
+
+/* The button should not fill the entire width */
+.actions {
+  margin-top: auto;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  width: auto;
+  max-width: max-content;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.5rem;
+  border: 0;
+  background: $color-primary;        
+  color: $color-primary-text;       
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: $color-primary-hover;
+}

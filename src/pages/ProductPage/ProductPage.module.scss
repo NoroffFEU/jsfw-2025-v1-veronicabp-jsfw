@@ -1,0 +1,190 @@
+/* src/pages/ProductPage/ProductPage.module.scss */
+@use "../../scss/variables" as *;
+
+.page {
+  display: grid;
+  gap: 2rem;
+}
+
+.wrap {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: 1fr;
+
+  @media (min-width: 800px) {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+.media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: #f2f2f2;
+  border: 1px solid $color-border-soft;
+  border-radius: 0.75rem;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+}
+
+.badge {
+  position: absolute;
+  left: 0.75rem;
+  top: 0.75rem;
+  background: $color-accent;  
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 0.5rem;
+}
+
+.info {
+  display: grid;
+  gap: 0.9rem;
+  justify-items: start;
+}
+
+.title {
+  color: $color-text;
+}
+
+.prices {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.now {
+  color: $color-text;
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.before {
+  color: #777;
+  text-decoration: line-through;
+}
+
+.desc {
+  color: #333;
+}
+
+/* Button */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.5rem;
+  background: $color-primary;       
+  color: $color-primary-text;      
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn:hover {
+  background: $color-primary-hover;
+}
+
+.reviews {
+  margin-top: 0.5rem;
+}
+
+.h2 {
+  margin-bottom: 0.5rem;
+}
+
+.muted {
+  color: #666;
+}
+
+.reviewList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.reviewItem {
+  padding: 0.75rem;
+  border: 1px solid $color-border-soft;
+  border-radius: 0.5rem;
+  background: #fff;
+}
+
+.reviewHead {
+  display: flex;
+  gap: 0.6rem;
+  align-items: baseline;
+  margin-bottom: 0.3rem;
+}
+
+.toast {
+  position: fixed;
+  top: 1.5rem;
+  right: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 1rem 1.25rem;
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: $color-text;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  z-index: 9999;
+  animation: fadeSlide 2.5s ease forwards;
+}
+
+.toastIcon svg {
+  width: 22px;
+  height: 22px;
+  stroke: $color-text;
+}
+
+.toastText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+
+  strong {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: $color-text;
+  }
+
+  span {
+    font-size: 0.8rem;
+    color: #333;
+  }
+}
+
+@keyframes fadeSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  10% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  85% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}

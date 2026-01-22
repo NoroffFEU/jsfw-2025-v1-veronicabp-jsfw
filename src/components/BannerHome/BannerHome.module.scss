@@ -1,0 +1,126 @@
+/* src/components/BannerHome/BannerHome.module.scss */
+@use "../../scss/variables" as *;
+
+.section {
+  position: relative;
+  margin-inline: calc(50% - 50vw);
+  padding: 3.5rem 1.5rem 5rem;
+  background: $color-surface;   
+  color: $color-text;  
+  overflow: hidden;
+}
+
+/* The content inside the banner */
+.inner {
+  width: min(1200px, 100%);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.3fr);
+  align-items: center;
+  gap: 2.5rem;
+}
+
+/* LEFT: text */
+.text {
+  max-width: 520px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.78rem;
+  margin: 0 0 0.9rem;
+  color: $color-accent;
+}
+
+.title {
+  margin: 0 0 1rem;
+  font-size: 2.3rem;
+  line-height: 1.15;
+  color: $color-text;                
+}
+
+.lead {
+  margin: 0 0 1.6rem;
+  font-size: 0.98rem;
+  line-height: 1.5;
+  opacity: 0.9;
+  color: $color-text;
+}
+
+/* buttons */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.55rem 1.2rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+/* dark button on light background */
+.primaryBtn {
+  background: $color-text;           
+  color: $color-primary-text;        
+}
+
+.primaryBtn:hover {
+  background: lighten($color-text, 6%);
+}
+
+/* outline button */
+.secondaryBtn {
+  background: transparent;
+  color: $color-text;
+  border: 2px solid $color-text; 
+}
+
+.secondaryBtn:hover {
+  background: rgba(34, 55, 65, 0.06);
+}
+
+/* RIGHT: image – takes up a little more than half */
+.media {
+  justify-self: end;
+  width: min(540px, 100%);
+  aspect-ratio: 4 / 3;
+  border-radius: 1.75rem;
+  overflow: hidden;
+  background: #ddd;
+
+  img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+  }
+}
+
+/* Responsive – image at the top on mobile */
+@media (max-width: 900px) {
+  .inner {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .media {
+    order: -1;             
+    justify-self: center;
+    width: 100%;
+  }
+
+  .section {
+    padding-block: 2.5rem 4rem;
+  }
+}

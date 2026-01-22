@@ -1,0 +1,63 @@
+/* src/pages/CheckoutSuccessPage/CheckoutSuccessPage.module.scss */
+@use "../../scss/variables" as *;
+
+.section {
+  position: relative;
+  z-index: 1;
+  padding: 2rem 1.25rem;
+  max-width: 720px;
+  margin: 2rem auto;
+  text-align: center;
+  background: $color-surface;            
+  border: 1px solid $color-border-soft;
+  border-radius: $radius-md;
+}
+
+.iconWrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 0.75rem;
+  border-radius: 999px;
+}
+
+.icon {
+  display: block;
+}
+
+.title {
+  font-size: 1.75rem;
+  margin: 0.25rem 0 0.25rem;
+  color: $color-text;               
+}
+
+.lead {
+  margin: 0 0 1rem;
+  color: $color-text;
+  opacity: 0.75;
+}
+
+.actions {
+  margin-top: 0.5rem;
+}
+
+.ctaBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem 1.1rem;
+  border-radius: 0.5rem;
+  background: $color-primary;       
+  color: $color-primary-text;       
+  text-decoration: none;
+  font-weight: 700;
+  border: 0;
+  text-transform: none;
+}
+
+.ctaBtn:hover {
+  background: $color-primary-hover;
+}
+
