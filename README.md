@@ -30,8 +30,7 @@ The application demonstrates the use of React fundamentals such as components, s
 npm install
 npm start
 
-## Live site
-Netlify: https://veronicabp-react-store.netlify.app
+
 
 
 
