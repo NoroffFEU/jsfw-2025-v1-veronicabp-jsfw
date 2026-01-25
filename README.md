@@ -29,14 +29,8 @@ The application demonstrates the use of React fundamentals such as components, s
 ### Install dependencies
 ```bash
 npm install
-npm start ```
+npm start
 
-### Build for production
-```bash
-npm run build ```
-
-## Live site
-Netlify: https://veronicabp-react-store.netlify.app
 
 
 
