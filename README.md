@@ -17,16 +17,15 @@ The application demonstrates the use of React fundamentals such as components, s
 - Responsive design
 
 ## Built with
-- React
+- React (Create React App)
 - React Router
 - React Hook Form
 - Yup
 - SCSS (CSS Modules)
-- Create React App
 
 ## Getting started
 
-### Install dependencies
+### Install dependencies & run locally
 ```bash
 npm install
 npm start
